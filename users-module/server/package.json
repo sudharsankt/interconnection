@@ -1,0 +1,8 @@
+{
+  "name": "meshly-users-module-server",
+  "version": "1.0.0",
+  "description": "Users, Profiles & Follows server module for Meshly",
+  "private": true,
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts"
+}
